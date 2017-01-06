@@ -1,4 +1,8 @@
 ionic run android --device
+ionic build android
+ionic resources
+ionic platform rm android
+ionic platform add https://github.com/apache/cordova-android.git#master
 
 Licencias:
 mkdir "%ANDROID_HOME%\licenses"
